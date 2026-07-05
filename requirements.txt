@@ -1,0 +1,10 @@
+requests>=2.31
+pandas>=2.1
+streamlit>=1.30
+plotly>=5.18
+python-dotenv>=1.0
+google-genai>=1.0
+openpyxl>=3.1
+cryptography>=42.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9

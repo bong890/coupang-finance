@@ -1,0 +1,29 @@
+# 비밀키 / 환경설정
+.env
+
+# 데이터베이스 (실판매 데이터)
+*.db
+*.sqlite
+*.sqlite3
+
+# 인증/멀티유저 (회원DB, 앱 마스터키, 유저별 데이터)
+app.db
+.app_secret
+data/users/
+
+# Streamlit 실제 시크릿 (예시 파일만 커밋)
+.streamlit/secrets.toml
+
+# 업로드한 광고비/원본 CSV
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+Thumbs.db
+.DS_Store
