@@ -27,3 +27,8 @@ venv/
 # OS
 Thumbs.db
 .DS_Store
+
+# 로그
+st_err.log
+st_out.log
+*.log
